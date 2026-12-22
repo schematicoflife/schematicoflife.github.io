@@ -1,6 +1,6 @@
 ---
 title: "왜 V×I가 Power인가?"
-date: 2026-03-26 04:43:00 +0900
+date: 2026-12-22 19:17:00 +0900
 categories: [기초, 회로이론]
 tags: [power, voltage, current, energy, sign convention]
 description: 전압은 전하 하나당 에너지, 전류는 1초에 지나가는 전하. 둘을 곱하면 1초당 에너지, 곧 전력이 된다.
